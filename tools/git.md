@@ -1,5 +1,3 @@
-# GIT
-
 To separately install GIT, use following command:
 
 ```
