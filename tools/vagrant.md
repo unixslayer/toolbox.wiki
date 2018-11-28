@@ -1,6 +1,6 @@
 To separately install Vagrant, use following command:
 
-`bash -c "$(wget https://raw.githubusercontent.com/unixslayer/tooler/master/tools/vagrant.sh -O -)"`
+`bash -c "$(wget https://raw.githubusercontent.com/unixslayer/toolbox/master/tools/vagrant.sh -O -)"`
 
 Additional configuration:
 

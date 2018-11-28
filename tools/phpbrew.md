@@ -1,5 +1,5 @@
 To separately install PHPBrew, use following command:
 
-`bash -c "$(wget https://raw.githubusercontent.com/unixslayer/tooler/master/tools/phpbrew.sh -O -)"`
+`bash -c "$(wget https://raw.githubusercontent.com/unixslayer/toolbox/master/tools/phpbrew.sh -O -)"`
 
-Read more about Docker in its [official docs](https://github.com/phpbrew/phpbrew/wiki).
+Read more about PHPBrew in its [official docs](https://github.com/phpbrew/phpbrew/wiki).

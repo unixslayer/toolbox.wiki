@@ -1,7 +1,7 @@
 To separately install GIT, use following command:
 
 ```
-bash -c "$(wget https://raw.githubusercontent.com/unixslayer/tooler/master/tools/git.sh -O -)"
+bash -c "$(wget https://raw.githubusercontent.com/unixslayer/toolbox/master/tools/git.sh -O -)"
 ```
 
 Additional configuration:

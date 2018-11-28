@@ -1,6 +1,6 @@
 To separately install Docker, use following command:
 
-`bash -c "$(wget https://raw.githubusercontent.com/unixslayer/tooler/master/tools/docker.sh -O -)"`
+`bash -c "$(wget https://raw.githubusercontent.com/unixslayer/toolbox/master/tools/docker.sh -O -)"`
 
 Docker will be installed both with docker-compose and docker-machine.
 
